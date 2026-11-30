@@ -33,7 +33,7 @@
     "@types/pngjs": "6.0.5",
     "typescript": "7.0.2",
     "vite": "6.4.6",
-    "vitest": "5.1.0"
+    "vitest": "5.1.1"
   },
   "dependencies": {
     "playwright": "1.65.1",
