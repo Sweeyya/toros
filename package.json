@@ -54,13 +54,13 @@
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "0.18.5",
-    "@biomejs/biome": "2.6.8",
-    "@changesets/cli": "3.0.3",
+    "@biomejs/biome": "2.6.9",
+    "@changesets/cli": "3.1.0",
     "@size-limit/preset-small-lib": "14.3.0",
     "knip": "6.45.1",
     "publint": "0.3.25",
     "size-limit": "14.3.0",
-    "turbo": "2.11.11",
+    "turbo": "2.11.13",
     "typescript": "7.0.2"
   },
   "license": "Apache-2.0"
